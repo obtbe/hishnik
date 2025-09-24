@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preorder - HISHNIK Drone Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-bg"></div>
+    
+    <nav>
+        <div class="nav-container">
+            <div class="logo">HISHNIK</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="product.html">Product</a>
+                <a href="contact.html">Contact</a>
+                <a href="preorder.html" class="preorder-btn active">Preorder</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <h1>Preorder HISHNIK</h1>
+            <p>Reserve your autonomous bird deterrent system today</p>
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <div class="container">
+            <h2>Packages & Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter Package</h3>
+                    <div class="price">$45,000</div>
+                    <ul>
+                        <li>1 HISHNIK Drone Unit</li>
+                        <li>Basic AI Vision System</li>
+                        <li>6 Months Warranty</li>
+                        <li>Standard Training</li>
+                        <li>Email Support</li>
+                    </ul>
+                    <button class="cta-button" onclick="scrollToForm()">Select Plan</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Professional Package</h3>
+                    <div class="price">$85,000</div>
+                    <ul>
+                        <li>2 HISHNIK Drone Units</li>
+                        <li>Advanced AI Vision System</li>
+                        <li>2 Years Warranty</li>
+                        <li>Comprehensive Training</li>
+                        <li>24/7 Priority Support</li>
+                        <li>GPS Geofencing Setup</li>
+                    </ul>
+                    <button class="cta-button" onclick="scrollToForm()">Select Plan</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Enterprise Package</h3>
+                    <div class="price">$150,000</div>
+                    <ul>
+                        <li>5 HISHNIK Drone Units</li>
+                        <li>Premium AI Vision System</li>
+                        <li>5 Years Warranty</li>
+                        <li>On-site Installation</li>
+                        <li>Dedicated Account Manager</li>
+                        <li>Custom Integration</li>
+                        <li>Emergency Response Team</li>
+                    </ul>
+                    <button class="cta-button" onclick="scrollToForm()">Select Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="preorder-form-section" id="preorderForm">
+        <div class="container">
+            <h2>Preorder Application</h2>
+            <p>Complete this form and our sales team will contact you within 24 hours</p>
+            
+            <form id="preorderForm" class="preorder-form">
+                <div class="form-columns">
+                    <div class="form-column">
+                        <h3>Contact Information</h3>
+                        <div class="form-group">
+                            <label for="preorderName">Full Name *</label>
+                            <input type="text" id="preorderName" name="preorderName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="preorderEmail">Email Address *</label>
+                            <input type="email" id="preorderEmail" name="preorderEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="preorderPhone">Phone Number *</label>
+                            <input type="tel" id="preorderPhone" name="preorderPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="preorderCompany">Company/Organization *</label>
+                            <input type="text" id="preorderCompany" name="preorderCompany" required>
+                        </div>
+                    </div>
+
+                    <div class="form-column">
+                        <h3>Order Details</h3>
+                        <div class="form-group">
+                            <label for="package">Preferred Package *</label>
+                            <select id="package" name="package" required>
+                                <option value="">Select a package</option>
+                                <option value="starter">Starter Package ($45,000)</option>
+                                <option value="professional">Professional Package ($85,000)</option>
+                                <option value="enterprise">Enterprise Package ($150,000)</option>
+                                <option value="custom">Custom Solution</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="quantity">Number of Units</label>
+                            <input type="number" id="quantity" name="quantity" min="1" value="1">
+                        </div>
+                        <div class="form-group">
+                            <label for="airport">Airport/Location</label>
+                            <input type="text" id="airport" name="airport" placeholder="e.g., Sheremetyevo International Airport">
+                        </div>
+                        <div class="form-group">
+                            <label for="timeline">Expected Deployment Timeline *</label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="">Select timeline</option>
+                                <option value="1-3 months">1-3 months</option>
+                                <option value="3-6 months">3-6 months</option>
+                                <option value="6-12 months">6-12 months</option>
+                                <option value="12+ months">12+ months</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="requirements">Specific Requirements or Notes</label>
+                    <textarea id="requirements" name="requirements" rows="4" placeholder="Please describe your specific needs, current bird strike issues, or any special requirements..."></textarea>
+                </div>
+
+                <div class="form-footer">
+                    <div class="privacy-notice">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <label for="privacy">I agree to the privacy policy and terms of service</label>
+                    </div>
+                    <button type="submit" class="cta-button large">Submit Preorder Application</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="delivery-info">
+        <div class="container">
+            <h2>Delivery & Implementation</h2>
+            <div class="delivery-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Application Review</h4>
+                    <p>Our team reviews your requirements within 24 hours</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Custom Proposal</h4>
+                    <p>We create a tailored solution for your airport</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Site Assessment</h4>
+                    <p>On-site evaluation and customization</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Training & Deployment</h4>
+                    <p>Complete installation and staff training</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">HISHNIK</div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="product.html">Product</a>
+                <a href="contact.html">Contact</a>
+                <a href="preorder.html">Preorder</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToForm() {
+            document.getElementById('preorderForm').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        document.getElementById('preorderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your preorder application! Our sales team will contact you within 24 hours.');
+            this.reset();
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

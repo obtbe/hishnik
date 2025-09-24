@@ -5,44 +5,96 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HISHNIK - Future of Airport Wildlife Control</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+    
     <nav>
-        <div class="logo">HISHNIK</div>
+        <div class="nav-container">
+            <div class="logo">HISHNIK</div>
+            <div class="nav-links">
+                <a href="product.html">Product</a>
+                <a href="contact.html">Contact</a>
+                <a href="preorder.html" class="preorder-btn">Preorder</a>
+            </div>
+        </div>
     </nav>
 
     <section class="hero">
         <div class="hero-content">
             <h1>The Future of Airport Wildlife Control</h1>
             <p>A self-operating drone that mimics birds of prey to prevent birdstrikes</p>
-            <button class="cta-button">Watch Demo</button>
+            <button class="cta-button" onclick="location.href='product.html'">Learn More</button>
         </div>
-        <div id="animation-container"></div>
+        <div id="animation-container">
+            <!-- Drone image with rotation -->
+            <img src="images/drone.png" alt="HISHNIK Drone" class="drone-image" id="drone-img">
+            <div class="birds-container">
+                <div class="bird"></div>
+                <div class="bird"></div>
+                <div class="bird"></div>
+            </div>
+        </div>
     </section>
 
     <section class="features">
         <div class="feature">
-            <h3>🚫 No Human Assistance</h3>
-            <p>Fully autonomous operation</p>
+            <div class="feature-icon">🚫</div>
+            <h3>No Human Assistance</h3>
+            <p>Fully autonomous operation with 24/7 monitoring</p>
         </div>
         <div class="feature">
-            <h3>🦅 Realistic Mimicry</h3>
-            <p>Appearance and behavior of actual predators</p>
+            <div class="feature-icon">🦅</div>
+            <h3>Realistic Mimicry</h3>
+            <p>Advanced biomimicry of predator appearance and behavior</p>
         </div>
         <div class="feature">
-            <h3>🎯 Computer Vision</h3>
-            <p>AI-powered bird detection and tracking</p>
+            <div class="feature-icon">🎯</div>
+            <h3>AI Vision System</h3>
+            <p>Computer vision powered bird detection and tracking</p>
+        </div>
+    </section>
+
+    <section class="safety">
+        <h2>Safety & Technology</h2>
+        <div class="tech-grid">
+            <div class="tech-item">
+                <h4>🛡️ GPS Geofencing</h4>
+                <p>Precise location control and collision prevention</p>
+            </div>
+            <div class="tech-item">
+                <h4>🔴 Emergency Protocols</h4>
+                <p>Automated landing during system failures</p>
+            </div>
+            <div class="tech-item">
+                <h4>⚡ Laser Deterrence</h4>
+                <p>Non-invasive bird scattering technology</p>
+            </div>
         </div>
     </section>
 
     <section class="quote">
-        <blockquote>
-            "The future belongs to this technology"
-            <cite>- Konstantin Evgenievich Fomin, Sheremetyevo International Airport</cite>
-        </blockquote>
+        <div class="quote-container">
+            <blockquote>
+                "The future belongs to this technology"
+            </blockquote>
+            <cite>- Konstantin Evgenievich Fomin, Head of Ornithological Flight Support, Sheremetyevo International Airport</cite>
+        </div>
     </section>
 
-    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">HISHNIK</div>
+            <div class="footer-links">
+                <a href="product.html">Product</a>
+                <a href="contact.html">Contact</a>
+                <a href="preorder.html">Preorder</a>
+            </div>
+        </div>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
